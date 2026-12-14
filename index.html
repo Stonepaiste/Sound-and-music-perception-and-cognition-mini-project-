@@ -1,334 +1,152 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.2">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    p.p3 {margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Times; -webkit-text-stroke: #000000}
-    p.p4 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Times; -webkit-text-stroke: #000000}
-    li.li1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    li.li2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
-    li.li6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times}
-    span.s1 {font-kerning: none}
-    span.s2 {-webkit-text-stroke: 0px #000000}
-    span.s3 {text-decoration: underline ; font-kerning: none}
-    span.s4 {text-decoration: underline ; font-kerning: none; color: #0000e9; -webkit-text-stroke: 0px #0000e9}
-    td.td1 {width: 12.0px; margin: 0.5px 0.5px 0.5px 0.5px; padding: 1.0px 1.0px 1.0px 1.0px}
-    td.td2 {width: 188.8px; margin: 0.5px 0.5px 0.5px 0.5px; padding: 1.0px 1.0px 1.0px 1.0px}
-    td.td3 {width: 123.6px; margin: 0.5px 0.5px 0.5px 0.5px; padding: 1.0px 1.0px 1.0px 1.0px}
-    td.td4 {width: 121.6px; margin: 0.5px 0.5px 0.5px 0.5px; padding: 1.0px 1.0px 1.0px 1.0px}
-    td.td5 {width: 203.0px; margin: 0.5px 0.5px 0.5px 0.5px; padding: 1.0px 1.0px 1.0px 1.0px}
-    ol.ol1 {list-style-type: decimal}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When is it too much?</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="p1"><span class="s1"><b>Contents</b><b></b></span></p>
-<ol class="ol1">
-  <li class="li2"><span class="s2"></span><span class="s3">About this project</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">Abstract</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">1. Introduction</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">2. Background</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">3. Research question &amp; hypotheses</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">4. Method</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">5. Results</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">6. Discussion</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">7. Conclusion</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">References</span></li>
-  <li class="li2"><span class="s2"></span><span class="s3">Appendix A: Questionnaire</span></li>
-</ol>
-<p class="p3"><span class="s1"><b>When is it too much?</b></span></p>
-<p class="p4"><span class="s1">Felt valence, energy and tension in calm and heavy sections of Sleep Token instrumentals, in fans and non-fans</span></p>
-<p class="p4"><span class="s1">Mathias Jaqué · Mini project, Sound and Music Perception and Cognition · [University] · [Month 2027]</span></p>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>About this project</b></span></h2>
-<p class="p4"><span class="s1">Why do some people love music that sounds aggressive while others find it unpleasant? Metal is loud, fast and distorted: cues linked to aggression, but also to high energy and arousal. This project tests how listeners with and without a taste for metal experience that energy.</span></p>
-<p class="p4"><span class="s1">Listeners hear 10 instrumental excerpts by Sleep Token that moves between calm, pop-like sections and full metal, without knowing it is the same band. Eight excerpts (15 s) come from inside one section and range from calm to extreme; two (about 30 s) switch suddenly from calm to heavy, to test the effect of surprise (the Reaction response in Huron's ITPRA model). Each excerpt is rated on how it makes the listener feel (valence, energy, tension, discrete emotions, two GEMS items, liking and “too intense”). The ratings are related to audio features measured with librosa (RMS energy, onset density, spectral centroid) and compared between metal fans and non-fans.</span></p>
-<p class="p4"><span class="s1"><b>Research questions</b><b></b></span></p>
-<ol class="ol1">
-  <li class="li1"><span class="s2"></span><span class="s1">Do energy ratings follow the measured energy (RMS, onset density) for both fans and non-fans?</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">Do non-fans experience the heaviest excerpts as more negative, tense and angry than fans do?</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">At what point does it become “too much” for non-fans, and does a sudden switch from calm to heavy make it feel more intense?</span></li>
-  <li class="li6"></li>
-</ol>
-<p class="p4"><span class="s1">The survey runs in PsyToolkit and takes about 15 minutes. The full questionnaire is in </span><span class="s4">Appendix A</span><span class="s1">.</span></p>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Abstract</b></span></h2>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>1. Introduction</b></span></h2>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>2. Background</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>2.1 Valence, energy and tension</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>2.2 Metal, aggression and the listener</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>2.3 Acoustic features</b></span></h3>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>3. Research question and hypotheses</b></span></h2>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4. Method</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4.1 Participants</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4.2 Stimuli</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4.3 Acoustic analysis</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4.4 Procedure</b></span></h3>
-<p class="p4"><span class="s1">The full questionnaire is in </span><span class="s4">Appendix A</span><span class="s1">.</span></p>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>4.5 Analysis</b></span></h3>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>5. Results</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>5.1 Acoustic features</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>5.2 Ratings across excerpts</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>5.3 Fans vs non-fans</b></span></h3>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>6. Discussion</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>6.1 Limitations</b></span></h3>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>6.2 Future work</b></span></h3>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>7. Conclusion</b></span></h2>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>References</b><b></b></span></h2>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Appendix A: Questionnaire</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Introduction (shown to participants)</b></span></h3>
-<p class="p4"><span class="s1"><b>How does this music make you feel?</b><b></b></span></p>
-<p class="p4"><span class="s1">Thank you for taking part in this student project for the course Sound and Music Perception and Cognition. You will hear 10 short pieces of instrumental music (15–30 seconds each) and rate how each one makes you feel. There are no right or wrong answers. It takes about 15 minutes.</span></p>
-<p class="p4"><span class="s1">Please use headphones in a quiet place and set a comfortable volume before you start. Do not change it afterwards.</span></p>
-<p class="p4"><span class="s1">Your answers are anonymous and only used for this project. You can stop at any time. Some excerpts are loud and intense. If you find one unpleasant, that is a valid answer.</span></p>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Part 1: About you</b></span></h3>
-<ol class="ol1">
-  <li class="li1"><span class="s2"></span><span class="s1">Do you agree to take part? (I am 18 or older and agree to take part / I do not agree)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How old are you?</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How would you describe yourself? (Woman / Man / Non-binary / Prefer not to say)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How much do you like metal music? (1 = not at all, 7 = very much)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How often do you listen to metal music? (Never / A few times a year / Monthly / Weekly / Daily)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">Would you call yourself a metal fan? (Yes / No)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How much do you like each of these genres? (1 = not at all, 7 = very much): Pop, Rock, Metal, Hip-hop or rap, Electronic, R&amp;B or soul, Classical, Jazz</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">How many years have you played an instrument or sung regularly? (number; 0 if never)</span></li>
-</ol>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Part 2: Ratings for each excerpt</b></span></h3>
-<p class="p4"><span class="s1">You will now hear 10 music excerpts in a random order. Press play and listen to the whole excerpt. You can only play it once. Then rate it. Rate how the music makes <b>you</b> feel, not what you think the music is trying to express.</span></p>
-<p class="p4"><span class="s1"><i>How does this music make you feel?</i> Every item is rated from 1 to 7.</span></p>
-<table cellspacing="0" cellpadding="0">
-  <tbody>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p8"><span class="s1"><b>#</b></span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p8"><span class="s1"><b>Item</b></span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p8"><span class="s1"><b>1 =</b></span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p8"><span class="s1"><b>7 =</b></span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p8"><span class="s1"><b>Source</b></span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">1</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Negative or positive?</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Very negative, unpleasant</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very positive, pleasant</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Valence (Eerola &amp; Vuoskoski, 2011)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">2</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">How much energy?</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Very low energy, calm</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very high energy, intense</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Energy (Eerola &amp; Vuoskoski, 2011)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">3</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Relaxed or tense?</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Very relaxed</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very tense</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Tension (Eerola &amp; Vuoskoski, 2011)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">4</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Happy</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Discrete emotion</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">5</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Sad</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Discrete emotion</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">6</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Angry or aggressive</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Discrete emotion</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">7</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Scared or uneasy</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Discrete emotion</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">8</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Surprised</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">ITPRA Reaction response (Huron, 2006)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">9</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Powerful: strong, triumphant, energetic</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">GEMS Power (Zentner et al., 2008)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">10</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">Peaceful: calm, serene, soothed</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">GEMS Peacefulness (Zentner et al., 2008)</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">11</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">I like this music</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Not at all</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Very much</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">Liking</span></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="middle" class="td1">
-        <p class="p1"><span class="s1">12</span></p>
-      </td>
-      <td valign="middle" class="td2">
-        <p class="p1"><span class="s1">This music is too intense for me</span></p>
-      </td>
-      <td valign="middle" class="td3">
-        <p class="p1"><span class="s1">Strongly disagree</span></p>
-      </td>
-      <td valign="middle" class="td4">
-        <p class="p1"><span class="s1">Strongly agree</span></p>
-      </td>
-      <td valign="middle" class="td5">
-        <p class="p1"><span class="s1">“Too much”</span></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Part 3: At the end</b></span></h3>
-<ol class="ol1">
-  <li class="li1"><span class="s2"></span><span class="s1">Did you recognise any of the music? (Yes / No / Not sure)</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">If yes, which artist or song?</span></li>
-  <li class="li1"><span class="s2"></span><span class="s1">Do you have any comments? (optional)</span></li>
-</ol>
-<p class="p4"><span class="s1">Thank-you page: “Thank you! All excerpts were instrumental versions of songs by Sleep Token”</span></p>
+<div class="layout">
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#about">About this project</a></li>
+      <li><a href="#abstract">Abstract</a></li>
+      <li><a href="#introduction">1. Introduction</a></li>
+      <li><a href="#background">2. Background</a></li>
+      <li><a href="#questions">3. Research question &amp; hypotheses</a></li>
+      <li><a href="#method">4. Method</a></li>
+      <li><a href="#results">5. Results</a></li>
+      <li><a href="#discussion">6. Discussion</a></li>
+      <li><a href="#conclusion">7. Conclusion</a></li>
+      <li><a href="#references">References</a></li>
+      <li><a href="#questionnaire">Appendix A: Questionnaire</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <header class="title">
+      <h1>When is it too much?</h1>
+      <p class="subtitle">Felt valence, energy and tension in calm and heavy sections of Sleep Token instrumentals, in fans and non-fans</p>
+      <p class="meta">Mathias Jaqué · Mini project, Sound and Music Perception and Cognition · [University] · [Month 2027]</p>
+    </header>
+
+    <section id="about" class="abstract">
+      <h2>About this project</h2>
+      <p>Why do some people love music that sounds aggressive while others find it unpleasant? Metal is loud, fast and distorted: cues linked to aggression, but also to high energy and arousal. This project tests how listeners with and without a taste for metal experience that energy.</p>
+      <p>Listeners hear 10 instrumental excerpts by Sleep Token, a band that moves between calm, pop-like sections and full metal, without knowing it is the same band. Eight excerpts (15 s) come from inside one section and range from calm to extreme; two (about 30 s) switch suddenly from calm to heavy, to test the effect of surprise (the Reaction response in Huron's ITPRA model). Each excerpt is rated on how it makes the listener feel (valence, energy, tension, discrete emotions, two GEMS items, liking and &ldquo;too intense&rdquo;). The ratings are related to audio features measured with librosa (RMS energy, onset density, spectral centroid) and compared between metal fans and non-fans.</p>
+      <p><strong>Research questions</strong></p>
+      <ol>
+        <li>Do energy ratings follow the measured energy (RMS, onset density) for both fans and non-fans?</li>
+        <li>Do non-fans experience the heaviest excerpts as more negative, tense and angry than fans do?</li>
+        <li>At what point does it become &ldquo;too much&rdquo; for non-fans, and does a sudden switch from calm to heavy make it feel more intense?</li>
+      </ol>
+      <p>The survey runs in PsyToolkit and takes about 15 minutes. The full questionnaire is in <a href="#questionnaire">Appendix A</a>.</p>
+    </section>
+
+    <section id="abstract" class="abstract">
+      <h2>Abstract</h2>
+    </section>
+
+    <section id="introduction">
+      <h2>1. Introduction</h2>
+    </section>
+
+    <section id="background">
+      <h2>2. Background</h2>
+      <h3>2.1 Valence, energy and tension</h3>
+      <h3>2.2 Metal, aggression and the listener</h3>
+      <h3>2.3 Acoustic features</h3>
+    </section>
+
+    <section id="questions">
+      <h2>3. Research question and hypotheses</h2>
+    </section>
+
+    <section id="method">
+      <h2>4. Method</h2>
+      <h3>4.1 Participants</h3>
+      <h3>4.2 Stimuli</h3>
+      <h3>4.3 Acoustic analysis</h3>
+      <h3>4.4 Procedure</h3>
+      <p>The full questionnaire is in <a href="#questionnaire">Appendix A</a>.</p>
+      <h3>4.5 Analysis</h3>
+    </section>
+
+    <section id="results">
+      <h2>5. Results</h2>
+      <h3>5.1 Acoustic features</h3>
+      <h3>5.2 Ratings across excerpts</h3>
+      <h3>5.3 Fans vs non-fans</h3>
+    </section>
+
+    <section id="discussion">
+      <h2>6. Discussion</h2>
+      <h3>6.1 Limitations</h3>
+      <h3>6.2 Future work</h3>
+    </section>
+
+    <section id="conclusion">
+      <h2>7. Conclusion</h2>
+    </section>
+
+    <section id="references">
+      <h2>References</h2>
+      </section>
+<section id="questionnaire">
+      <h2>Appendix A: Questionnaire</h2>
+      <h3>Introduction (shown to participants)</h3>
+      <p><strong>How does this music make you feel?</strong></p>
+      <p>Thank you for taking part in this student project for the course Sound and Music Perception and Cognition. You will hear 10 short pieces of instrumental music (15&ndash;30 seconds each) and rate how each one makes you feel. There are no right or wrong answers. It takes about 15 minutes.</p>
+      <p>Please use headphones in a quiet place and set a comfortable volume before you start. Do not change it afterwards.</p>
+      <p>Your answers are anonymous and only used for this project. You can stop at any time. Some excerpts are loud and intense. If you find one unpleasant, that is a valid answer.</p>
+
+      <h3>Part 1: About you</h3>
+      <ol>
+        <li>Do you agree to take part? (I am 18 or older and agree to take part / I do not agree)</li>
+        <li>How old are you?</li>
+        <li>How would you describe yourself? (Woman / Man / Non-binary / Prefer not to say)</li>
+        <li>How much do you like metal music? (1 = not at all, 7 = very much)</li>
+        <li>How often do you listen to metal music? (Never / A few times a year / Monthly / Weekly / Daily)</li>
+        <li>Would you call yourself a metal fan? (Yes / No)</li>
+        <li>How much do you like each of these genres? (1 = not at all, 7 = very much): Pop, Rock, Metal, Hip-hop or rap, Electronic, R&amp;B or soul, Classical, Jazz</li>
+        <li>How many years have you played an instrument or sung regularly? (number; 0 if never)</li>
+      </ol>
+
+      <h3>Part 2: Ratings for each excerpt</h3>
+      <p>You will now hear 10 music excerpts in a random order. Press play and listen to the whole excerpt. You can only play it once. Then rate it. Rate how the music makes <strong>you</strong> feel, not what you think the music is trying to express.</p>
+      <p><em>How does this music make you feel?</em> Every item is rated from 1 to 7.</p>
+      <table>
+        <thead>
+          <tr><th class="num">#</th><th>Item</th><th>1 =</th><th>7 =</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Negative or positive?</td><td>Very negative, unpleasant</td><td>Very positive, pleasant</td><td>Valence (Eerola &amp; Vuoskoski, 2011)</td></tr>
+          <tr><td class="num">2</td><td>How much energy?</td><td>Very low energy, calm</td><td>Very high energy, intense</td><td>Energy (Eerola &amp; Vuoskoski, 2011)</td></tr>
+          <tr><td class="num">3</td><td>Relaxed or tense?</td><td>Very relaxed</td><td>Very tense</td><td>Tension (Eerola &amp; Vuoskoski, 2011)</td></tr>
+          <tr><td class="num">4</td><td>Happy</td><td>Not at all</td><td>Very much</td><td>Discrete emotion</td></tr>
+          <tr><td class="num">5</td><td>Sad</td><td>Not at all</td><td>Very much</td><td>Discrete emotion</td></tr>
+          <tr><td class="num">6</td><td>Angry or aggressive</td><td>Not at all</td><td>Very much</td><td>Discrete emotion</td></tr>
+          <tr><td class="num">7</td><td>Scared or uneasy</td><td>Not at all</td><td>Very much</td><td>Discrete emotion</td></tr>
+          <tr><td class="num">8</td><td>Surprised</td><td>Not at all</td><td>Very much</td><td>ITPRA Reaction response (Huron, 2006)</td></tr>
+          <tr><td class="num">9</td><td>Powerful: strong, triumphant, energetic</td><td>Not at all</td><td>Very much</td><td>GEMS Power (Zentner et al., 2008)</td></tr>
+          <tr><td class="num">10</td><td>Peaceful: calm, serene, soothed</td><td>Not at all</td><td>Very much</td><td>GEMS Peacefulness (Zentner et al., 2008)</td></tr>
+          <tr><td class="num">11</td><td>I like this music</td><td>Not at all</td><td>Very much</td><td>Liking</td></tr>
+          <tr><td class="num">12</td><td>This music is too intense for me</td><td>Strongly disagree</td><td>Strongly agree</td><td>&ldquo;Too much&rdquo;</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Part 3: At the end</h3>
+      <ol>
+        <li>Did you recognise any of the music? (Yes / No / Not sure)</li>
+        <li>If yes, which artist or song?</li>
+        <li>Do you have any comments? (optional)</li>
+      </ol>
+      <p>Thank-you page: &ldquo;Thank you! All excerpts were instrumental versions of songs by Sleep Token.&rdquo;</p>
+    </section>
+  </main>
+</div>
 </body>
 </html>
